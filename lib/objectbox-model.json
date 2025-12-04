@@ -1,0 +1,121 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:1682493589614917210",
+      "lastPropertyId": "7:1995528393869041004",
+      "name": "BenchmarkHistory",
+      "properties": [
+        {
+          "id": "1:9207114368534681693",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:4816119357304532043",
+          "name": "timestamp",
+          "type": 10
+        },
+        {
+          "id": "3:7164518980999262590",
+          "name": "deviceInfoJson",
+          "type": 9
+        },
+        {
+          "id": "4:2934319924425124774",
+          "name": "initTime",
+          "type": 8
+        },
+        {
+          "id": "5:363901750758155970",
+          "name": "resultsJson",
+          "type": 9
+        },
+        {
+          "id": "6:1311702189044276405",
+          "name": "storageMetricsJson",
+          "type": 9
+        },
+        {
+          "id": "7:1995528393869041004",
+          "name": "memoryMetricsJson",
+          "type": 9
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:52152802154936044",
+      "lastPropertyId": "10:1246936908092139921",
+      "name": "Customer",
+      "properties": [
+        {
+          "id": "1:9105953265024675823",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:104761550300577714",
+          "name": "firstName",
+          "type": 9
+        },
+        {
+          "id": "3:8597196866871821279",
+          "name": "lastName",
+          "type": 9
+        },
+        {
+          "id": "4:52230540643595955",
+          "name": "company",
+          "type": 9
+        },
+        {
+          "id": "5:2486200046412969736",
+          "name": "city",
+          "type": 9
+        },
+        {
+          "id": "6:743429963567770059",
+          "name": "country",
+          "type": 9
+        },
+        {
+          "id": "7:1075078911608284562",
+          "name": "phone1",
+          "type": 9
+        },
+        {
+          "id": "8:218754577249300578",
+          "name": "email",
+          "type": 9
+        },
+        {
+          "id": "9:4781584832902014158",
+          "name": "subscriptionDate",
+          "type": 10
+        },
+        {
+          "id": "10:1246936908092139921",
+          "name": "website",
+          "type": 9
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "2:52152802154936044",
+  "lastIndexId": "0:0",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
